@@ -318,6 +318,24 @@
       background: rgba(0, 255, 157, 0.1);
     }
   </style>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script>
+  (function () {
+    const tg = window.Telegram && window.Telegram.WebApp;
+    if (!tg) return;
+    tg.ready();
+    tg.expand();
+    if (typeof tg.disableVerticalSwipes === "function") {
+      tg.disableVerticalSwipes();
+    }
+    if (tg.setHeaderColor) {
+      tg.setHeaderColor("#070b10");
+    }
+    if (tg.setBackgroundColor) {
+      tg.setBackgroundColor("#070b10");
+    }
+  })();
+</script>
 </head>
 <body>
   <div class="app">
